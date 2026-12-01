@@ -206,7 +206,7 @@
   <div class="intro">
     <div class="intro-text">
       <h1>Waqar Ali Soomro</h1>
-      <p class="field">Probability · stochastic processes · random walks with memory</p>
+      <p class="field">Probability · stochastic processes · random walks with memory and reinforcement</p>
       <p class="position">MSc Applied Mathematics (Stochastics), 2026<br>Teaching assistant, Institute of Mathematics<br>Budapest University of Technology and Economics</p>
       <p class="quick">Email: <a href="mailto:waqar.soomro124@gmail.com">waqar.soomro124@gmail.com</a> · <a href="cv.pdf">Curriculum vitae (PDF)</a></p>
     </div>
@@ -216,8 +216,10 @@
   <section id="research">
     <h2>Research</h2>
     <div class="prose">
-      <p>I work in probability theory, with a focus on random walks with memory and the martingale methods used to identify their scaling limits. My MSc thesis, supervised by Dr Bálint Vető, studied the Elephant Random Walk in its superdiffusive regime. I am also interested in limit theorems and large deviations, and in Monte Carlo methods for stochastic simulation.</p>
-      <p>Earlier, in a Project Laboratory supervised by Dr Roland Molontay (2024–25), I carried out a panel-data econometric analysis of ten-year sovereign bond yields against debt-to-GDP ratios for the Visegrád Four, followed by machine-learning methods on structured graph data.</p>
+      <p>I work in probability theory, with interests in random walks with memory and reinforcement, limit theorems, and phase transitions of stochastic processes on random graphs, including percolation and epidemic models.</p>
+      <p>My MSc thesis, supervised by Dr Bálint Vető, worked through the two established routes to the superdiffusive limit of the Elephant Random Walk — Bercu's martingale method and the Guérin–Laulin–Raschel fixed-point equation — and re-derived the first four moments of the limit in full, including the third and fourth, which Bercu's paper only sketches.</p>
+      <p>Building on the thesis, I have written a <a href="erw-general-paper.pdf">single-author preprint</a> on the step-reinforced random walk with a general step distribution. I show that the superdiffusive limit <i>Q</i> splits as <i>Q</i> = <i>ξ</i><sub>1</sub><i>W</i> + <i>R</i>, where the pair (<i>W</i>, <i>R</i>) is the unique solution of a bivariate distributional fixed-point system, and derive from it a recursion for all moments of <i>Q</i>, giving the fifth and sixth explicitly and extending the four obtained by Kiss and Vető.</p>
+      <p>The direction I want to work on next is quantitative. The pathwise <i>L</i><sup>2</sup> rate of convergence is elementary, but the law of the rescaled walk at finite <i>n</i> is open — no bound on its distance to the limit law in Wasserstein, Kolmogorov or total variation distance, and no Berry–Esseen statement for the superdiffusive fluctuation theorem. The fixed-point identities above seem to supply the kind of finite-<i>n</i> relations such a theory needs.</p>
     </div>
   </section>
 
@@ -237,13 +239,17 @@
 
   <section id="publications">
     <h2>Publications</h2>
-    <h3 class="group">Conference papers</h3>
+    <h3 class="group">Preprints</h3>
     <ol class="pubs">
-      <li><span class="num">[1]</span><span>M. Meghwar, W. A. Soomro, T. Kovács, and B. Lal. <cite>ACF-guided LSTM framework for multi-step indoor temperature forecasting in IoT smart buildings.</cite> <span class="venue">IEEE Smart World Congress 2026, Italy. Accepted.</span></span></li>
+      <li><span class="num">[1]</span><span>W. A. Soomro. <cite>A bivariate fixed-point system and all moments of the superdiffusive elephant random walk with general step distribution.</cite> <span class="venue">Preprint, 2026. <a href="erw-general-paper.pdf">PDF</a></span></span></li>
+    </ol>
+    <h3 class="group">Conference papers</h3>
+    <ol class="pubs" start="2">
+      <li><span class="num">[2]</span><span>M. Meghwar, W. A. Soomro, T. Kovács, and B. Lal. <cite>ACF-guided LSTM framework for multi-step indoor temperature forecasting in IoT smart buildings.</cite> <span class="venue">Proceedings of IEEE Smart World Congress 2026, Italy, 7–11 September 2026.</span></span></li>
     </ol>
     <h3 class="group">Theses</h3>
-    <ol class="pubs">
-      <li><span class="num">[2]</span><span>W. A. Soomro. <cite>Limiting distribution of the Elephant Random Walk in the superdiffusive regime.</cite> <span class="venue">MSc thesis, Budapest University of Technology and Economics, 2026.</span></span></li>
+    <ol class="pubs" start="3">
+      <li><span class="num">[3]</span><span>W. A. Soomro. <cite>Limiting distribution of the Elephant Random Walk in the superdiffusive regime.</cite> <span class="venue">MSc thesis, Budapest University of Technology and Economics, 2026.</span></span></li>
     </ol>
   </section>
 
@@ -274,7 +280,7 @@
     <div class="dated">
       <div class="row">
         <span class="when">Autumn 2026</span>
-        <p>Probability Theory 1 (demonstrator); Calculus 1 (teaching assistant); Mathematics G3k for professional pilots (examination grading).</p>
+        <p><strong>Course instructor</strong>, Introductory Mathematics; <strong>teaching assistant</strong>, Mathematics G3k (Differential Equations).</p>
       </div>
       <div class="row">
         <span class="when">Spring 2026</span>
@@ -346,7 +352,7 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap"><p>Last updated October 2026</p></div>
+  <div class="wrap"><p>Last updated December 2026</p></div>
 </footer>
 </body>
 </html>
