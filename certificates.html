@@ -13,10 +13,11 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap bar">
-    <a class="home" href="index.html">Waqar Ali Soomro</a>
-    <nav class="site-nav" aria-label="Main">
+<div class="band">
+  <header class="wrap">
+    <div class="bar">
+      <a class="home" href="index.html">Waqar Ali Soomro</a>
+      <nav class="site-nav" aria-label="Main">
       <a href="research.html">Research</a>
       <a href="publications.html">Publications</a>
       <a href="projects.html">Projects</a>
@@ -25,20 +26,21 @@
       <a href="experience.html">Experience</a>
       <a href="certificates.html" aria-current="page">Certificates</a>
       <a href="cv.pdf">CV</a>
-    </nav>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap page-head">
+    <h1>Certificates</h1>
+    <p>32 online courses and short projects, and 6 other trainings and events, each with its own certificate, and one MITx course completed without one. “Verify” opens the issuer’s public record, where there is one. Most were issued under the shorter name Waqar Ali.</p>
   </div>
-</header>
+</div>
 
 <main class="wrap">
 
-  <div class="page-head">
-    <h1>Certificates</h1>
-    <p class="note">32 online courses and short projects, and 6 other trainings and events, each with its own certificate. “Verify” opens the issuer’s public record, where there is one. Most were issued under the shorter name Waqar Ali.</p>
-  </div>
-
-  <section>
+  <nav class="jump" aria-label="Certificate groups"><a href="#probability-and-statistics">Probability and statistics</a><a href="#machine-learning">Machine learning</a><a href="#data-analysis">Data analysis</a><a href="#differential-equations">Differential equations</a><a href="#calculus-and-algebra">Calculus and algebra</a><a href="#optimisation">Optimisation</a><a href="#programming">Programming</a><a href="#logic-and-engineering">Logic and engineering</a><a href="#other-training">Other training</a><a href="#no-certificate">Without a certificate</a></nav>
+  <section id="probability-and-statistics">
     <h2>Probability and statistics</h2>
-    <div class="entries">
+    <div class="entries gallery">
     <article class="entry" id="mitx-6431x-probability">
       <div class="entry-text">
         <h3>Probability: The Science of Uncertainty and Data (6.431x)</h3>
@@ -48,12 +50,20 @@
       </div>
       <a class="thumb" href="certificates/mitx-6431x-probability.pdf"><img src="thumbs/mitx-6431x-probability.jpg" alt="Certificate: Probability: The Science of Uncertainty and Data (6.431x)" loading="lazy"></a>
     </article>
+    <article class="entry" id="mitx-186501x-statistics">
+      <div class="entry-text">
+        <h3>Fundamentals of Statistics (18.6501x)</h3>
+        <p class="work-meta">MITx · course completed, without a certificate</p>
+        <p>Estimators, confidence intervals and hypothesis tests, goodness of fit, linear and generalised linear models, and principal component analysis.</p>
+        <p class="docs"><a href="https://learn.mit.edu/courses/course-v1:MITxT+18.6501x">About the course</a></p>
+      </div>
+    </article>
     </div>
   </section>
 
-  <section>
+  <section id="machine-learning">
     <h2>Machine learning</h2>
-    <div class="entries">
+    <div class="entries gallery">
     <article class="entry" id="supervised-machine-learning">
       <div class="entry-text">
         <h3>Supervised Machine Learning: Regression and Classification</h3>
@@ -75,9 +85,9 @@
     </div>
   </section>
 
-  <section>
+  <section id="data-analysis">
     <h2>Data analysis</h2>
-    <div class="entries">
+    <div class="entries gallery">
     <article class="entry" id="google-data-visualization-tableau">
       <div class="entry-text">
         <h3>Share Data Through the Art of Visualization</h3>
@@ -171,9 +181,9 @@
     </div>
   </section>
 
-  <section>
+  <section id="differential-equations">
     <h2>Differential equations</h2>
-    <div class="entries">
+    <div class="entries gallery">
     <article class="entry" id="mitx-1803fx-fourier-pde">
       <div class="entry-text">
         <h3>Fourier Series and Partial Differential Equations (18.03Fx)</h3>
@@ -204,9 +214,9 @@
     </div>
   </section>
 
-  <section>
+  <section id="calculus-and-algebra">
     <h2>Calculus and algebra</h2>
-    <div class="entries">
+    <div class="entries gallery">
     <article class="entry" id="matrix-algebra">
       <div class="entry-text">
         <h3>Matrix Algebra for Engineers</h3>
@@ -246,9 +256,9 @@
     </div>
   </section>
 
-  <section>
+  <section id="optimisation">
     <h2>Optimisation</h2>
-    <div class="entries">
+    <div class="entries gallery">
     <article class="entry" id="operations-research-3">
       <div class="entry-text">
         <h3>Operations Research (3): Theory</h3>
@@ -279,9 +289,9 @@
     </div>
   </section>
 
-  <section>
+  <section id="programming">
     <h2>Programming</h2>
-    <div class="entries">
+    <div class="entries gallery">
     <article class="entry" id="mathworks-curve-fitting">
       <div class="entry-text">
         <h3>Curve Fitting Onramp (MATLAB)</h3>
@@ -339,9 +349,9 @@
     </div>
   </section>
 
-  <section>
+  <section id="logic-and-engineering">
     <h2>Logic and engineering</h2>
-    <div class="entries">
+    <div class="entries gallery">
     <article class="entry" id="think-again-2">
       <div class="entry-text">
         <h3>Think Again II: How to Reason Deductively</h3>
@@ -372,9 +382,9 @@
     </div>
   </section>
 
-  <section>
+  <section id="other-training">
     <h2>Other training and participation</h2>
-    <div class="entries">
+    <div class="entries gallery">
     <article class="entry" id="mathematics-olympiad">
       <div class="entry-text">
         <h3>National Mathematics Olympiad</h3>
@@ -432,7 +442,7 @@
     </div>
   </section>
 
-  <section>
+  <section id="no-certificate">
     <h2>Without a certificate here</h2>
     <div class="dated">
       <div class="row">
@@ -445,7 +455,7 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap"><p>Last updated December 2026</p></div>
+  <div class="wrap"><p>Waqar Ali Soomro, Budapest · <a href="mailto:waqar.soomro124@gmail.com">waqar.soomro124@gmail.com</a></p><p>Last updated December 2026</p></div>
 </footer>
 </body>
 </html>
