@@ -156,6 +156,9 @@
   .note { color: var(--soft); }
   .after { margin-top: 14px; max-width: 76ch; }
 
+  /* Certificates page */
+  .page-head { display: grid; gap: 12px; max-width: 70ch; margin-bottom: 40px; }
+
   /* Contact */
   .contact { display: flex; flex-wrap: wrap; gap: 20px 56px; }
   .contact > div { flex: 1 1 260px; min-width: 0; }
@@ -195,6 +198,7 @@
       <a href="#research">Research</a>
       <a href="#publications">Publications</a>
       <a href="#teaching">Teaching</a>
+      <a href="certificates.html">Certificates</a>
       <a href="cv.pdf">CV</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -207,7 +211,7 @@
     <div class="intro-text">
       <h1>Waqar Ali Soomro</h1>
       <p class="field">Probability · stochastic processes · random walks with memory and reinforcement</p>
-      <p class="position">MSc Applied Mathematics (Stochastics), 2026<br>Teaching assistant, Institute of Mathematics<br>Budapest University of Technology and Economics</p>
+      <p class="position">MSc Applied Mathematics (Stochastics), 2026<br>Course instructor and teaching assistant, Institute of Mathematics<br>Budapest University of Technology and Economics</p>
       <p class="quick">Email: <a href="mailto:waqar.soomro124@gmail.com">waqar.soomro124@gmail.com</a> · <a href="cv.pdf">Curriculum vitae (PDF)</a></p>
     </div>
     <img class="portrait" src="photo.jpg" width="176" height="220" alt="Portrait of Waqar Ali Soomro">
@@ -216,10 +220,9 @@
   <section id="research">
     <h2>Research</h2>
     <div class="prose">
-      <p>I work in probability theory, with interests in random walks with memory and reinforcement and limit theorems, and in probabilistic methods at the interface with statistics and machine learning.</p>
-      <p>My MSc thesis, supervised by Dr Bálint Vető, worked through the two established routes to the superdiffusive limit of the Elephant Random Walk — Bercu's martingale method and the Guérin–Laulin–Raschel fixed-point equation — and re-derived the first four moments of the limit in full, including the third and fourth, which Bercu's paper only sketches.</p>
-      <p>Building on the thesis, I have written a <a href="erw-general-paper.pdf">preprint</a> with <a href="https://math.bme.hu/~vetob/">Dr Bálint Vető</a> on the step-reinforced random walk with a general step distribution. We show that the superdiffusive limit <i>Q</i> splits as <i>Q</i> = <i>ξ</i><sub>1</sub><i>W</i> + <i>R</i>, where the pair (<i>W</i>, <i>R</i>) is the unique solution of a bivariate distributional fixed-point system, and derive from it a recursion for all moments of <i>Q</i>, giving the fifth and sixth explicitly and extending the four obtained by Kiss and Vető.</p>
-      <p>The direction I want to work on next is quantitative. The pathwise <i>L</i><sup>2</sup> rate of convergence is elementary, but the law of the rescaled walk at finite <i>n</i> is open — no bound on its distance to the limit law in Wasserstein, Kolmogorov or total variation distance, and no Berry–Esseen statement for the superdiffusive fluctuation theorem. The fixed-point identities above seem to supply the kind of finite-<i>n</i> relations such a theory needs.</p>
+      <p>I work in probability theory, mainly on random walks with memory and reinforcement and their limit theorems. I am also interested in probabilistic methods in statistics and machine learning.</p>
+      <p>With <a href="https://math.bme.hu/~vetob/">Dr Bálint Vető</a>, I have written a <a href="erw-general-paper.pdf">preprint</a> on the superdiffusive elephant random walk with general steps. It splits the limit as <i>Q</i> = <i>ξ</i><sub>1</sub><i>W</i> + <i>R</i> and shows that the pair (<i>W</i>, <i>R</i>) is the unique solution of a bivariate distributional fixed-point system. This gives one recursion for all moments of <i>Q</i>. It recovers the first four, found by <a href="https://arxiv.org/abs/2112.00066">Kiss and Vető</a>, and adds the fifth and sixth.</p>
+      <p>Next, I would like to study how fast the rescaled walk converges to its limit.</p>
     </div>
   </section>
 
@@ -228,12 +231,12 @@
     <div class="prose">
       <div>
         <p class="work-title">Limiting Distribution of the Elephant Random Walk in the Superdiffusive Regime</p>
-        <p class="work-meta">MSc thesis, BME Institute of Mathematics, 2026 · Supervisor: Dr Bálint Vető</p>
+        <p class="work-meta">MSc thesis, BME Institute of Mathematics, 2026 · Supervisor: Dr Bálint Vető · <a href="thesis-summary.pdf">One-page summary (PDF)</a></p>
       </div>
-      <p>The Elephant Random Walk is a non-Markovian walk whose next step repeats, with probability <i>p</i>, a uniformly chosen earlier step, and reverses it otherwise. For <i>p</i> &gt; 3/4 the walk is superdiffusive and, after rescaling, converges to a non-Gaussian limit.</p>
+      <p>At each step, the elephant random walk picks one of its earlier steps at random and repeats it with probability <i>p</i>, or reverses it. For <i>p</i> &gt; 3/4 the rescaled walk converges to a non-Gaussian limit.</p>
       <p class="formula"><i>S</i><sub><i>n</i></sub> / <i>n</i><sup>2<i>p</i> − 1</sup> → <i>L</i><span class="cond">almost surely, for <i>p</i> &gt; 3/4</span></p>
-      <p>The thesis gives a largely self-contained treatment of the two established routes to this limit: Bercu’s martingale method and the Guérin–Laulin–Raschel fixed-point equation, with proofs expanded and filled in. The third- and fourth-moment computations, only sketched in Bercu’s paper, are carried out in full by a Gamma-telescoping argument, and the two approaches are shown to give identical moments up to fourth order.</p>
-      <p>Defended publicly on 7 July 2026 before a committee of Prof. Marianna Bolla, Dr Balázs Ráth and Dr Attila Nagy.</p>
+      <p>The thesis works through two known routes to this limit: <a href="https://arxiv.org/abs/1707.04130">Bercu’s martingale method</a> and the <a href="https://arxiv.org/abs/2308.14630">fixed-point equation of Guérin, Laulin and Raschel</a>. It writes out in full the third and fourth moments, which Bercu’s paper only sketches, and checks that both routes give the same first four moments.</p>
+      <p>Defended publicly on 7 July 2026 before Prof. Marianna Bolla, Dr Balázs Ráth and Dr Attila Nagy.</p>
     </div>
   </section>
 
@@ -245,11 +248,11 @@
     </ol>
     <h3 class="group">Conference papers</h3>
     <ol class="pubs" start="2">
-      <li><span class="num">[2]</span><span>M. Meghwar, W. A. Soomro, T. Kovács, and B. Lal. <cite>ACF-guided LSTM framework for multi-step indoor temperature forecasting in IoT smart buildings.</cite> <span class="venue">Proceedings of the IEEE Smart World Congress 2026, Italy, 7–11 September 2026. DOI: <a href="https://doi.org/10.1109/SWC69865.2026.11764014">10.1109/SWC69865.2026.11764014</a>.</span></span></li>
+      <li><span class="num">[2]</span><span>M. Meghwar, T. Kovács, W. A. Soomro, and B. Lal. <cite>ACF-guided LSTM framework for multi-step indoor temperature forecasting in IoT smart buildings.</cite> <span class="venue">Proceedings of the IEEE Smart World Congress 2026, Italy, 7–11 September 2026. DOI: <a href="https://doi.org/10.1109/SWC69865.2026.11764014">10.1109/SWC69865.2026.11764014</a>.</span></span></li>
     </ol>
     <h3 class="group">Theses</h3>
     <ol class="pubs" start="3">
-      <li><span class="num">[3]</span><span>W. A. Soomro. <cite>Limiting distribution of the Elephant Random Walk in the superdiffusive regime.</cite> <span class="venue">MSc thesis, Budapest University of Technology and Economics, 2026.</span></span></li>
+      <li><span class="num">[3]</span><span>W. A. Soomro. <cite>Limiting distribution of the Elephant Random Walk in the superdiffusive regime.</cite> <span class="venue">MSc thesis, Budapest University of Technology and Economics, 2026. <a href="thesis-summary.pdf">Summary</a></span></span></li>
     </ol>
   </section>
 
@@ -257,16 +260,16 @@
     <h2>Education</h2>
     <div class="dated">
       <div class="row">
+        <span class="when">since Sep 2026</span>
+        <p><strong>Partial studies</strong> (non-degree), Budapest University of Technology and Economics. <span class="note">Autumn 2026: Analysis 1.</span></p>
+      </div>
+      <div class="row">
         <span class="when">2024 – 2026</span>
         <p><strong>MSc Applied Mathematics</strong>, specialisation in Stochastics, Budapest University of Technology and Economics. <span class="note">Final classification <em>excellent with highest honours</em> (4.73 / 5.00); Stipendium Hungaricum scholar.</span></p>
       </div>
       <div class="row">
-        <span class="when">from 2026</span>
-        <p><strong>Partial studies</strong> in probability and stochastic processes <span class="note">(<i lang="hu">részismereti képzés</i>)</span>, Budapest University of Technology and Economics.</p>
-      </div>
-      <div class="row">
         <span class="when">2022 – 2024</span>
-        <p><strong>M.S. Applied Mathematics</strong>, coursework completed, NED University of Engineering and Technology, Karachi. <span class="note">GPA 3.96 / 4.00.</span></p>
+        <p><strong>M.S. Applied Mathematics</strong>, 21 of 30 credits completed, degree not conferred, NED University of Engineering and Technology, Karachi. <span class="note">CGPA 3.96 / 4.00.</span></p>
       </div>
       <div class="row">
         <span class="when">2017 – 2021</span>
@@ -275,39 +278,62 @@
     </div>
   </section>
 
+  <section id="skills">
+    <h2>Skills and certificates</h2>
+    <div class="dated">
+      <div class="row">
+        <span class="when">Programming</span>
+        <p>Python, R, MATLAB, LaTeX.</p>
+      </div>
+      <div class="row">
+        <span class="when">SAS</span>
+        <p>Used for data analysis in Statistical Program Packages 2 at BME, autumn 2025. <span class="note">Course grade: excellent.</span></p>
+      </div>
+      <div class="row">
+        <span class="when">Tableau</span>
+        <p>Learned in Google’s <a href="https://www.coursera.org/learn/visualize-data">Share Data Through the Art of Visualization</a>, 2025. <a href="certificates/google-data-visualization-tableau.pdf">Certificate</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Languages</span>
+        <p>Sindhi and Urdu (native), English (C1).</p>
+      </div>
+    </div>
+    <p class="after"><a href="certificates.html">All course certificates</a>, including MITx courses in probability and differential equations.</p>
+  </section>
+
   <section id="teaching">
     <h2>Teaching</h2>
     <div class="dated">
       <div class="row">
         <span class="when">Autumn 2026</span>
-        <p><strong>Course instructor</strong>, Introductory Mathematics; <strong>teaching assistant</strong>, Mathematics G3k (Differential Equations).</p>
+        <p><strong>Course instructor</strong>, Introductory Mathematics: teaches the classes and writes the midterm papers. <strong>Teaching assistant</strong>, Mathematics G3k (Differential Equations): marks tests.</p>
       </div>
       <div class="row">
         <span class="when">Spring 2026</span>
-        <p>Calculus 2, groups G2f and A2a (teaching assistant). Wrote the midterm, retake and combined examination papers and the weekly exercise sheets with full solutions, typeset in LaTeX.</p>
+        <p><strong>Practice teacher</strong>, Calculus 2, groups G2f and A2a: wrote weekly exercise sheets, and midterm and retake papers with full solutions.</p>
       </div>
     </div>
     <p class="after note">All at the Institute of Mathematics, Budapest University of Technology and Economics.</p>
   </section>
 
   <section id="service">
-    <h2>Service</h2>
+    <h2>Service and membership</h2>
     <div class="dated">
       <div class="row">
-        <span class="when">2027</span>
-        <p><strong>Examination supervisor</strong>, 68th International Mathematical Olympiad, Budapest, July 2027. Selected by the national organising committee.</p>
+        <span class="when">since 2026</span>
+        <p><strong>Founder</strong>, BME International Mathematics Support Society, a student initiative to help international students with mathematics; to be inaugurated in 2026–27.</p>
       </div>
       <div class="row">
-        <span class="when">since 2026</span>
-        <p><strong>Founder</strong>, BME International Mathematics Support Society, a student initiative helping international students at BME with mathematics; to be inaugurated in 2026–27 under the BME International Affairs Committee.</p>
+        <span class="when">since Oct 2025</span>
+        <p><strong>Member</strong>, <a href="https://www.ams.org/">American Mathematical Society</a>.</p>
       </div>
       <div class="row">
         <span class="when">2022</span>
-        <p><strong>Flood-relief volunteer</strong>, northern Sindh: fundraising and distribution of rations and clothing to displaced families.</p>
+        <p><strong>Flood-relief volunteer</strong>, northern Sindh, Pakistan: raised funds and distributed rations and clothing.</p>
       </div>
       <div class="row">
         <span class="when">2016 – 2017</span>
-        <p><strong>Volunteer teacher</strong>, Lakhi, Sindh: reading and elementary mathematics for primary-age children.</p>
+        <p><strong>Volunteer teacher</strong>, Lakhi, Sindh, Pakistan: reading and basic mathematics for village children.</p>
       </div>
     </div>
   </section>
@@ -317,7 +343,7 @@
     <div class="dated">
       <div class="row">
         <span class="when">2024 – 2026</span>
-        <p><strong>Stipendium Hungaricum Scholarship</strong>, full Hungarian government scholarship for MSc study at BME, administered by Tempus Public Foundation.</p>
+        <p><strong>Stipendium Hungaricum Scholarship</strong>, full Hungarian government scholarship for the MSc at BME.</p>
       </div>
       <div class="row">
         <span class="when">2023</span>
@@ -325,7 +351,7 @@
       </div>
       <div class="row">
         <span class="when">2017 – 2021</span>
-        <p><strong>Government of Pakistan need-based scholarship</strong> for undergraduate study at Mehran University of Engineering and Technology.</p>
+        <p><strong>Government of Pakistan merit-based scholarship</strong> for undergraduate study at Mehran University.</p>
       </div>
     </div>
   </section>
@@ -348,7 +374,6 @@
         </ul>
       </div>
     </div>
-    <p class="after">Languages: Sindhi and Urdu (native), English (advanced).</p>
   </section>
 
 </main>

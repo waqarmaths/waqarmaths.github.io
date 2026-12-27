@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Certificates · Waqar Ali Soomro</title>
+<meta name="author" content="Waqar Ali Soomro">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231D3B6E'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23FFFFFF'%3EW%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Course certificates of Waqar Ali Soomro, with verification links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap">
+<style>
+  /* Layout: a plain faculty-style homepage. A thin header bar with links, then one reading column; dates sit in a narrow left column. */
+  :root {
+    --bg: #FFFFFF;
+    --panel: #F1F3F6;
+    --ink: #141821;
+    --soft: #2B3240;
+    --muted: #596170;
+    --accent: #1D3B6E;
+    --rule: #DADFE6;
+    --serif: 'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif;
+    --sans: 'Source Sans 3', 'Source Sans Pro', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0F141D;
+      --panel: #161D29;
+      --ink: #E7EAF0;
+      --soft: #C8CEDA;
+      --muted: #98A2B3;
+      --accent: #A9C4F5;
+      --rule: #283142;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0F141D;
+    --panel: #161D29;
+    --ink: #E7EAF0;
+    --soft: #C8CEDA;
+    --muted: #98A2B3;
+    --accent: #A9C4F5;
+    --rule: #283142;
+    color-scheme: dark;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; height: auto; }
+  p { margin: 0; }
+  strong { font-weight: 600; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+
+  .wrap {
+    max-width: 1012px;
+    margin-inline: auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+
+  /* Header bar */
+  .site-header { background: var(--panel); border-bottom: 1px solid var(--rule); }
+  .bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 28px;
+    font-family: var(--sans);
+  }
+  .home { padding-block: 13px; font-size: 17px; font-weight: 600; color: var(--ink); text-decoration: none; }
+  .site-nav { display: flex; flex-wrap: wrap; column-gap: 22px; font-size: 16px; }
+  .site-nav a { padding-block: 12px; text-decoration: none; }
+  .site-nav a:hover { text-decoration: underline; }
+
+  main { padding-block: 48px 8px; }
+
+  /* Introduction */
+  .intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 24px 48px;
+    align-items: start;
+    margin-bottom: 44px;
+  }
+  .intro-text { display: grid; gap: 12px; min-width: 0; }
+  h1 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .field { font-size: 20px; font-style: italic; color: var(--accent); }
+  .position { margin-top: 4px; color: var(--soft); line-height: 1.55; }
+  .quick { margin-top: 4px; font-family: var(--sans); font-size: 16px; color: var(--soft); }
+  .portrait { display: block; width: 176px; height: 220px; object-fit: cover; border: 1px solid var(--rule); }
+
+  /* Sections */
+  section { margin-bottom: 40px; }
+  h2 {
+    margin: 0 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--rule);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  h3 { margin: 0; }
+  .prose { display: grid; gap: 14px; max-width: 70ch; }
+  .work-title { font-size: 21px; font-style: italic; line-height: 1.3; text-wrap: balance; }
+  .work-meta { margin-top: 4px; font-family: var(--sans); font-size: 16px; color: var(--muted); }
+  .formula { margin-block: 6px; text-align: center; font-size: 21px; }
+  .formula sub, .formula sup { font-size: 0.66em; line-height: 0; }
+  .formula .cond { margin-left: 0.6em; font-size: 0.78em; color: var(--muted); }
+
+  /* Publications */
+  .group { margin-bottom: 8px; font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--soft); }
+  .pubs { margin: 0 0 18px; padding: 0; list-style: none; display: grid; gap: 10px; max-width: 70ch; }
+  .pubs:last-child { margin-bottom: 0; }
+  .pubs li { display: grid; grid-template-columns: 2.4em minmax(0, 1fr); }
+  .num { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .venue { color: var(--soft); }
+
+  /* Dated entries */
+  .dated { display: grid; gap: 14px; max-width: 76ch; }
+  .row { display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 24px; }
+  .when {
+    padding-top: 2px;
+    font-family: var(--sans);
+    font-size: 15.5px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .note { color: var(--soft); }
+  .after { margin-top: 14px; max-width: 76ch; }
+
+  /* Certificates page */
+  .page-head { display: grid; gap: 12px; max-width: 70ch; margin-bottom: 40px; }
+
+  /* Contact */
+  .contact { display: flex; flex-wrap: wrap; gap: 20px 56px; }
+  .contact > div { flex: 1 1 260px; min-width: 0; }
+  .label { margin-bottom: 4px; font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--soft); }
+  address { font-style: normal; line-height: 1.5; }
+  .links { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+  .links a { overflow-wrap: anywhere; }
+
+  /* Footer */
+  .site-footer p {
+    padding-block: 16px 40px;
+    border-top: 1px solid var(--rule);
+    font-family: var(--sans);
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  /* Phones */
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    .site-nav { column-gap: 16px; font-size: 15px; }
+    main { padding-block: 28px 0; }
+    .intro { grid-template-columns: minmax(0, 1fr); gap: 18px; margin-bottom: 36px; }
+    .portrait { order: -1; width: 120px; height: 150px; }
+    h1 { font-size: 34px; }
+    .field { font-size: 19px; }
+    .row { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+    .when { padding-top: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="home" href="index.html#top">Waqar Ali Soomro</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#research">Research</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#teaching">Teaching</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="cv.pdf">CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <div class="page-head">
+    <h1>Certificates</h1>
+    <p class="note">32 online courses and short projects, each with its certificate. Where the issuer keeps a public record, “Verify” opens it. Most were issued under the shorter name Waqar Ali.</p>
+  </div>
+
+  <section>
+    <h2>Probability and statistics</h2>
+    <div class="dated">
+      <div class="row">
+        <span class="when">Aug 2023</span>
+        <p>Probability: The Science of Uncertainty and Data (6.431x), <span class="note">MITx.</span> <a href="certificates/mitx-6431x-probability.pdf">Certificate</a> · <a href="https://courses.edx.org/certificates/7d435407f6384d5e93933ac50f3144c4">Verify</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Machine learning</h2>
+    <div class="dated">
+      <div class="row">
+        <span class="when">Dec 2024</span>
+        <p>Supervised Machine Learning: Regression and Classification, <span class="note">DeepLearning.AI and Stanford.</span> <a href="certificates/supervised-machine-learning.pdf">Certificate</a> · <a href="https://coursera.org/verify/R1JMO5X7QWLA">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Dec 2024</span>
+        <p>Dimensionality Reduction Techniques, <span class="note">MathWorks.</span> <a href="certificates/mathworks-dimensionality-reduction.pdf">Certificate</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Data analysis</h2>
+    <div class="dated">
+      <div class="row">
+        <span class="when">Sep 2025</span>
+        <p>Share Data Through the Art of Visualization (uses Tableau), <span class="note">Google.</span> <a href="certificates/google-data-visualization-tableau.pdf">Certificate</a> · <a href="https://coursera.org/verify/KKUYN89XMDSU">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Aug 2024</span>
+        <p>Data Analysis with R Programming, <span class="note">Google.</span> <a href="certificates/google-data-analysis-r.pdf">Certificate</a> · <a href="https://coursera.org/verify/KDKALOI5F4BT">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Jul 2024</span>
+        <p>Process Data from Dirty to Clean, <span class="note">Google.</span> <a href="certificates/google-process-data.pdf">Certificate</a> · <a href="https://coursera.org/verify/22GUWK2CB4F7">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Nov 2023</span>
+        <p>Prepare Data for Exploration, <span class="note">Google.</span> <a href="certificates/google-prepare-data.pdf">Certificate</a> · <a href="https://coursera.org/verify/VF3YXQ86FTEQ">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Nov 2023</span>
+        <p>Ask Questions to Make Data-Driven Decisions, <span class="note">Google.</span> <a href="certificates/google-ask-questions.pdf">Certificate</a> · <a href="https://coursera.org/verify/CY2AWDBKVS2G">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Nov 2023</span>
+        <p>Foundations: Data, Data, Everywhere, <span class="note">Google.</span> <a href="certificates/google-foundations-data.pdf">Certificate</a> · <a href="https://coursera.org/verify/LEKMKPS2YD6U">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Oct 2023</span>
+        <p>Introduction to Data Analysis using Microsoft Excel (project), <span class="note">Coursera.</span> <a href="certificates/excel-data-analysis.pdf">Certificate</a> · <a href="https://coursera.org/verify/VJGKN8DSAJKC">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Oct 2023</span>
+        <p>Chi-Squared Test in Google Sheets (project), <span class="note">Coursera.</span> <a href="certificates/chi-squared-test.pdf">Certificate</a> · <a href="https://coursera.org/verify/JGUVUC4H22RB">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">May 2021</span>
+        <p>Interpret Population and Sample Variances in Google Sheets (project), <span class="note">Coursera.</span> <a href="certificates/sample-variances.pdf">Certificate</a> · <a href="https://coursera.org/verify/QGVK5GWE2FAG">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Apr 2021</span>
+        <p>Calculate Basic Descriptive Statistics in Google Sheets (project), <span class="note">Coursera.</span> <a href="certificates/descriptive-statistics.pdf">Certificate</a> · <a href="https://coursera.org/verify/E4X2DVU8G3ZQ">Verify</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Differential equations</h2>
+    <div class="dated">
+      <div class="row">
+        <span class="when">May 2023</span>
+        <p>Fourier Series and Partial Differential Equations (18.03Fx), <span class="note">MITx.</span> <a href="certificates/mitx-1803fx-fourier-pde.pdf">Certificate</a> · <a href="https://courses.edx.org/certificates/a5830d0e11af41e486084e7994f1682d">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Mar 2023</span>
+        <p>Linear Algebra and N×N Systems (18.033x), <span class="note">MITx.</span> <a href="certificates/mitx-18033x-nxn-systems.pdf">Certificate</a> · <a href="https://courses.edx.org/certificates/aa8a7f1889ed47afb9502095efb67bd5">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Nov 2022</span>
+        <p>2×2 Systems (18.032x), <span class="note">MITx.</span> <a href="certificates/mitx-18032x-2x2-systems.pdf">Certificate</a> · <a href="https://courses.edx.org/certificates/f31176256995418eb3c8ca8793d616e8">Verify</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculus and algebra</h2>
+    <div class="dated">
+      <div class="row">
+        <span class="when">Oct 2022</span>
+        <p>Matrix Algebra for Engineers, <span class="note">HKUST.</span> <a href="certificates/matrix-algebra.pdf">Certificate</a> · <a href="https://coursera.org/verify/22K946VHTY3H">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Dec 2021</span>
+        <p>Calculus through Data &amp; Modelling: Series and Integration, <span class="note">Johns Hopkins.</span> <a href="certificates/calculus-series-integration.pdf">Certificate</a> · <a href="https://coursera.org/verify/264M35HMAWEA">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Nov 2020</span>
+        <p>Fibonacci Numbers and the Golden Ratio, <span class="note">HKUST.</span> <a href="certificates/fibonacci-golden-ratio.pdf">Certificate</a> · <a href="https://coursera.org/verify/56G8TNJ9Z89T">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Jun 2020</span>
+        <p>Vector Calculus for Engineers, <span class="note">HKUST.</span> <a href="certificates/vector-calculus.pdf">Certificate</a> · <a href="https://coursera.org/verify/L2BC9ZN2B8WA">Verify</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Optimisation</h2>
+    <div class="dated">
+      <div class="row">
+        <span class="when">Aug 2023</span>
+        <p>Operations Research (3): Theory, <span class="note">National Taiwan University.</span> <a href="certificates/operations-research-3.pdf">Certificate</a> · <a href="https://coursera.org/verify/R4EDKKX95ASQ">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Jun 2023</span>
+        <p>Operations Research (2): Optimization Algorithms, <span class="note">National Taiwan University.</span> <a href="certificates/operations-research-2.pdf">Certificate</a> · <a href="https://coursera.org/verify/BVBQHY5LB5L7">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Mar 2023</span>
+        <p>Operations Research (1): Models and Applications, <span class="note">National Taiwan University.</span> <a href="certificates/operations-research-1.pdf">Certificate</a> · <a href="https://coursera.org/verify/QKRSN72QP69J">Verify</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Programming</h2>
+    <div class="dated">
+      <div class="row">
+        <span class="when">Nov 2023</span>
+        <p>Curve Fitting Onramp (MATLAB), <span class="note">MathWorks.</span> <a href="certificates/mathworks-curve-fitting.pdf">Certificate</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Feb 2023</span>
+        <p>Introduction to Programming with MATLAB, <span class="note">Vanderbilt.</span> <a href="certificates/matlab-programming.pdf">Certificate</a> · <a href="https://coursera.org/verify/T6LHVF3H4SSU">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Jun 2022</span>
+        <p>MATLAB Onramp, <span class="note">MathWorks.</span> <a href="certificates/mathworks-matlab-onramp.pdf">Certificate</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Mar 2022</span>
+        <p>PCAP: Programming Essentials in Python, <span class="note">Cisco and Python Institute.</span> <a href="certificates/pcap-python-essentials.pdf">Certificate</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Jan 2021</span>
+        <p>Problem Solving Using Computational Thinking, <span class="note">Michigan.</span> <a href="certificates/computational-thinking.pdf">Certificate</a> · <a href="https://coursera.org/verify/F4YKG643GKND">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Aug 2020</span>
+        <p>Programming for Everybody (Getting Started with Python), <span class="note">Michigan.</span> <a href="certificates/python-for-everybody.pdf">Certificate</a> · <a href="https://coursera.org/verify/MSM9V39DGNKT">Verify</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Logic and engineering</h2>
+    <div class="dated">
+      <div class="row">
+        <span class="when">Nov 2023</span>
+        <p>Think Again II: How to Reason Deductively, <span class="note">Duke.</span> <a href="certificates/think-again-2.pdf">Certificate</a> · <a href="https://coursera.org/verify/9QDU7A2GDNFM">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Oct 2023</span>
+        <p>Think Again I: How to Understand Arguments, <span class="note">Duke.</span> <a href="certificates/think-again-1.pdf">Certificate</a> · <a href="https://coursera.org/verify/UTJ3ZLVGYK97">Verify</a></p>
+      </div>
+      <div class="row">
+        <span class="when">Jul 2022</span>
+        <p>Introduction to Engineering Mechanics, <span class="note">Georgia Tech.</span> <a href="certificates/engineering-mechanics.pdf">Certificate</a> · <a href="https://coursera.org/verify/VJBPX43JRJMT">Verify</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><p>Last updated December 2026</p></div>
+</footer>
+</body>
+</html>
