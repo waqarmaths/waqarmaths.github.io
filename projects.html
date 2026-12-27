@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects · Waqar Ali Soomro</title>
+<meta name="author" content="Waqar Ali Soomro">
+<meta name="description" content="Course projects, seminar papers and side projects of Waqar Ali Soomro.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231D3B6E'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23FFFFFF'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="home" href="index.html">Waqar Ali Soomro</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="education.html">Education</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="experience.html">Experience</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="cv.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="page-head">
+    <h1>Projects</h1>
+    <p class="note">Coursework from the MSc at BME, newest first, then side projects in biology. Papers are linked where they are available, and joint work names my co-author.</p>
+  </div>
+
+  <section>
+    <h2>Course projects and seminar papers</h2>
+    <div class="entries">
+    <article class="entry" id="sum-versus-maximum">
+      <div class="entry-text">
+        <h3>Sum versus maximum of half-normal random variables</h3>
+        <p class="work-meta">Extreme Value Theory, 2026 · presentation</p>
+        <p>Can the sum of <i>n</i> independent half-normal variables have the same distribution as a constant times their maximum? This was conjectured by Arnold and Villasenor. I presented K. Okamura’s 2026 paper, which shows that the answer is no for <i>n</i> ≥ 3.</p>
+        <p class="docs"><a href="reports/sum-versus-maximum-slides.pdf">Slides (PDF)</a> <a href="https://arxiv.org/abs/2604.10395">Okamura’s paper (arXiv)</a></p>
+      </div>
+      <a class="thumb" href="reports/sum-versus-maximum-slides.pdf"><img src="thumbs/sum-versus-maximum-slides.jpg" alt="First slide" loading="lazy"></a>
+    </article>
+    <article class="entry" id="interior-point">
+      <div class="entry-text">
+        <h3>Interior-point algorithms for linear complementarity problems</h3>
+        <p class="work-meta">Mathematical Modelling Seminar 2, 2025 · seminar paper</p>
+        <p>Many equilibrium and optimisation problems can be written as a linear complementarity problem. This short survey, based on a lecture by Petra Renáta Rigó, describes how interior-point methods solve them by following a central path. It compares three ways of choosing the search direction: algebraic transformations, kernel functions and the parabolic target space.</p>
+        <p class="docs"><a href="reports/interior-point-algorithms.pdf">Paper (PDF)</a></p>
+      </div>
+      <a class="thumb" href="reports/interior-point-algorithms.pdf"><img src="thumbs/interior-point-algorithms.jpg" alt="First page of the document" loading="lazy"></a>
+    </article>
+    <article class="entry" id="smart-buildings">
+      <div class="entry-text">
+        <h3>IoT-based predictive modelling for smart buildings with LSTM and CNN networks</h3>
+        <p class="work-meta">Statistical Program Packages 2, November 2025 · project report · Instructor: Prof. József Csicsman</p>
+        <p>Neural networks trained on one to two weeks of real sensor data from buildings, for four tasks:</p>
+        <ul><li>forecasting electricity demand (LSTM);</li><li>forecasting outdoor conditions (LSTM);</li><li>forecasting indoor temperature for heating and cooling (LSTM);</li><li>detecting whether a room is occupied, from CO₂, motion, light, temperature and humidity (CNN).</li></ul>
+        <p>The report covers data cleaning, resampling to one-minute steps, models and results, in Python with TensorFlow. It also discusses the main limit: the recordings are too short to show seasonal patterns.</p>
+      </div>
+    </article>
+    <article class="entry" id="sigma-connectivity">
+      <div class="entry-text">
+        <h3>Sigma-connectivity of graphs</h3>
+        <p class="work-meta">Mathematical Modelling Seminar 2, November 2025 · seminar paper</p>
+        <p>Ordinary connectivity asks for the smallest number of vertices whose removal breaks a graph apart. Sigma-connectivity, introduced by B. Balof and D. Guichard, instead averages over all possible removals, so it measures how well a network usually survives. My notes work through the definition on paths, cycles and complete graphs, and link it to the vertex-reliability polynomial.</p>
+      </div>
+    </article>
+    <article class="entry" id="random-environments">
+      <div class="entry-text">
+        <h3>Markov chains in random environments</h3>
+        <p class="work-meta">Mathematical Modelling Seminar 2, October 2025 · seminar paper</p>
+        <p>In these chains the transition probabilities themselves depend on a second random process, the environment. The paper summarises results presented by Attila Lovas on stationary solutions, mixing and functional central limit theorems, with examples from machine learning, queues and econometrics.</p>
+        <p class="docs"><a href="reports/markov-chains-random-environments.pdf">Paper (PDF)</a></p>
+      </div>
+      <a class="thumb" href="reports/markov-chains-random-environments.pdf"><img src="thumbs/markov-chains-random-environments.jpg" alt="First page of the document" loading="lazy"></a>
+    </article>
+    <article class="entry" id="gaussian-copula">
+      <div class="entry-text">
+        <h3>Gaussian copula model for two stock prices</h3>
+        <p class="work-meta">Stochastic Models, 2024 · joint project, in R</p>
+        <p>A copula separates how two quantities depend on each other from how each behaves alone. The data are 100 days of prices for a pair of stocks. The report studies the distribution of each price and how closely the two move together, as the basis for the copula model.</p>
+      </div>
+    </article>
+    <article class="entry" id="bayesian-var">
+      <div class="entry-text">
+        <h3>Bayesian vector autoregression</h3>
+        <p class="work-meta">Time Series Analysis with Applications in Finance, 2024 · project, in MATLAB</p>
+        <p>A vector autoregression models several time series together, each depending on the past of all of them. The project fitted a Bayesian version to US data on eight variables, including GDP, inflation, unemployment and the federal funds rate.</p>
+        <ul><li><strong>Priors compared:</strong> Jeffreys, Minnesota, and the conjugate and independent normal-Wishart priors.</li><li><strong>Forecasts:</strong> one quarter, one year and two years ahead, for the full sample and for the years before Covid.</li><li><strong>Checks:</strong> root mean squared error on a growing sample, and impulse responses of GDP, inflation and unemployment to each other.</li></ul>
+      </div>
+    </article>
+    <article class="entry" id="customer-churn">
+      <div class="entry-text">
+        <h3>Customer churn prediction with probability models</h3>
+        <p class="work-meta">Mathematical Modelling Seminar 1, December 2024 · with R. Mbhiza</p>
+        <p>An overview of generative, discriminative and graphical models, and how they can be combined with behavioural data to predict which customers will leave.</p>
+      </div>
+    </article>
+    <article class="entry" id="reproducibility">
+      <div class="entry-text">
+        <h3>The reproducibility crisis: is there a statistical solution?</h3>
+        <p class="work-meta">Mathematical Modelling Seminar 1, December 2024 · with R. Mbhiza</p>
+        <p>Why many findings in the social and behavioural sciences fail to replicate, from small samples to selective reporting, and what preregistration, multiverse analysis and open science can do about it.</p>
+      </div>
+    </article>
+    <article class="entry" id="portfolio-theory">
+      <div class="entry-text">
+        <h3>Portfolio theory</h3>
+        <p class="work-meta">Mathematical Modelling Seminar 1, 2024 · with R. Mbhiza</p>
+        <p>A seminar paper on how to balance risk and return when choosing investments.</p>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section id="biology">
+    <h2>Side projects in biology</h2>
+    <div class="entries">
+    <article class="entry" id="genetic-drift">
+      <div class="entry-text">
+        <h3>Random genetic drift in the Wright–Fisher model</h3>
+        <p class="work-meta">In progress, 2026 · Python</p>
+        <p>In a finite population, one of two gene variants eventually disappears by chance alone. I simulate how long this takes and compare it with the diffusion result, about 4<i>N</i> ln 2 generations for <i>N</i> individuals when both variants start equally common. I also look at how “sleeping” individuals, such as seeds in the soil, delay the loss.</p>
+      </div>
+    </article>
+    <article class="entry" id="mitochondrial-dna">
+      <div class="entry-text">
+        <h3>Mitochondrial DNA mutations in ageing cells</h3>
+        <p class="work-meta">Planned</p>
+        <p>Question: can chance alone explain how mutations build up in the mitochondrial DNA of a cell with age? The plan is to use a Moran model.</p>
+      </div>
+    </article>
+    <article class="entry" id="tumour-growth">
+      <div class="entry-text">
+        <h3>Tumour growth with memory</h3>
+        <p class="work-meta">Planned</p>
+        <p>Question: how does age-dependent cell division change the growth rate and the extinction probability of a tumour? The plan is to use a non-Markovian branching process.</p>
+      </div>
+    </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><p>Last updated December 2026</p></div>
+</footer>
+</body>
+</html>
