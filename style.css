@@ -82,16 +82,26 @@ h1 { font-size: 68px; font-weight: 400; line-height: 1.08; }
 .page-head h1::after { content: ''; display: block; width: 28px; height: 28px; margin: 18px auto 16px; background: url(ajrak/star-white.svg) 0 0 / 100% no-repeat; }
 .page-head p { max-width: 52ch; margin-inline: auto; font-size: 22px; line-height: 1.45; color: var(--band-soft); text-wrap: balance; }
 
-/* Home page introduction: the portrait is the centre of the medallion, laid over the printed cloth */
-.intro { display: grid; grid-template-columns: minmax(0, 1fr) 520px; column-gap: 64px; align-items: center; position: relative; isolation: isolate; padding-block: 44px; }
-.intro::after { content: ''; position: absolute; z-index: -2; inset-block: 0; left: calc(100% - 24px - 260px); right: calc(50% - 50vw); background: url(ajrak/border-v.svg) 0 0 / 48px 42.667px repeat-y, linear-gradient(rgb(20 35 77 / .3), rgb(20 35 77 / .3)), url(ajrak/field.svg) 48px 50% / 108px 108px; }
-.intro::before { content: ''; grid-area: 1 / 2; place-self: center; z-index: -1; width: 600px; aspect-ratio: 1; margin: 0 -40px; border-radius: 50%; background: url(ajrak/medallion.svg) 0 0 / 100% no-repeat; box-shadow: 0 0 0 10px var(--band), 0 24px 70px 12px rgb(6 10 28 / .6); animation: turn 300s linear infinite; }
+/* Home page introduction: the portrait in a frame of Ajrak borders with starred corners, laid over the printed cloth */
+.intro { --pw: 312px; --ph: 416px; --b: 54px; --col: 548px; display: grid; grid-template-columns: minmax(0, 1fr) var(--col); column-gap: 56px; align-items: center; position: relative; isolation: isolate; padding-block: 60px; }
+.intro::after { content: ''; position: absolute; z-index: -2; inset-block: 0; left: calc(100% - 24px - var(--col)); right: calc(50% - 50vw); background: url(ajrak/border-v.svg) 0 0 / 48px 42.667px repeat-y, linear-gradient(rgb(20 35 77 / .3), rgb(20 35 77 / .3)), url(ajrak/field.svg) 48px 50% / 108px 108px; }
+.intro::before {
+  content: ''; grid-area: 1 / 2; place-self: center; z-index: -1; box-sizing: content-box; width: var(--pw); height: var(--ph); padding: var(--b);
+  --star: url(ajrak/star-white.svg); --square: linear-gradient(#1B2F66, #1B2F66); --s: calc(var(--b) * .62); --o: calc(var(--b) * .19);
+  background:
+    var(--star) left var(--o) top var(--o) / var(--s) var(--s) no-repeat, var(--star) right var(--o) top var(--o) / var(--s) var(--s) no-repeat,
+    var(--star) left var(--o) bottom var(--o) / var(--s) var(--s) no-repeat, var(--star) right var(--o) bottom var(--o) / var(--s) var(--s) no-repeat,
+    var(--square) 0 0 / var(--b) var(--b) no-repeat, var(--square) 100% 0 / var(--b) var(--b) no-repeat,
+    var(--square) 0 100% / var(--b) var(--b) no-repeat, var(--square) 100% 100% / var(--b) var(--b) no-repeat,
+    url(ajrak/border.svg) 50% 0 / auto var(--b) repeat-x, url(ajrak/border.svg) 50% 100% / auto var(--b) repeat-x,
+    url(ajrak/border-v.svg) 0 50% / var(--b) auto repeat-y, url(ajrak/border-v.svg) 100% 50% / var(--b) auto repeat-y;
+  box-shadow: 0 0 0 2px var(--band-white), 0 0 0 10px var(--band), 0 20px 60px 14px rgb(6 10 28 / .6);
+}
 .intro-text { grid-area: 1 / 1; }
-.portrait { grid-area: 1 / 2; place-self: center; display: block; width: 298px; height: 298px; object-fit: cover; object-position: 50% 8%; border: 8px solid var(--band-white); border-radius: 50%; outline: 3px solid var(--madder-deep); }
+.portrait { grid-area: 1 / 2; place-self: center; display: block; width: var(--pw); height: var(--ph); object-fit: cover; object-position: 50% 30%; border: 7px solid var(--band-white); }
 .intro h1 { font-size: 100px; line-height: .95; letter-spacing: -.015em; }
 .field { margin-top: 24px; font-size: 29px; font-style: italic; line-height: 1.3; color: var(--band-white); text-wrap: balance; }
 .position { margin-top: 28px; padding-top: 26px; border-top: 1px solid var(--band-rule); font-size: 21px; color: var(--band-soft); }
-@keyframes turn { to { transform: rotate(360deg); } }
 @keyframes walk { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 .quick { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; font-family: var(--sans); font-size: 16px; }
 .quick a { padding: 12px 26px; transition: background-color .2s, color .2s; border: 1px solid var(--band-white); text-decoration: none; }
@@ -198,10 +208,7 @@ address { font-style: normal; }
 .site-footer a { color: var(--band-ink); }
 
 @media (max-width: 1240px) {
-  .intro { grid-template-columns: minmax(0, 1fr) 460px; column-gap: 48px; }
-  .intro::after { left: calc(100% - 24px - 230px); }
-  .intro::before { width: 500px; margin: 0 -20px; }
-  .portrait { width: 250px; height: 250px; }
+  .intro { --pw: 264px; --ph: 352px; --b: 45px; --col: 464px; column-gap: 40px; }
   .intro h1 { font-size: 84px; }
   .cloth::after { width: 224px; left: 30px; }
 }
@@ -210,11 +217,9 @@ address { font-style: normal; }
   h2 { margin-bottom: 26px; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .page-head::before { background-position: -290px 50%, calc(100% + 290px) 50%; background-size: 420px 420px; }
-  .intro { grid-template-columns: minmax(0, 1fr); row-gap: 40px; padding-block: 36px 52px; }
+  .intro { --pw: 234px; --ph: 312px; --b: 40.5px; grid-template-columns: minmax(0, 1fr); row-gap: 48px; padding-block: 44px 52px; }
   .intro::after { inset: 0 auto auto calc(50% - 50vw); width: 100vw; height: 300px; background: url(ajrak/border.svg) 50% 100% / 48px 54px repeat-x, linear-gradient(rgb(20 35 77 / .3), rgb(20 35 77 / .3)), url(ajrak/field.svg) 50% 0 / 96px 96px; }
   .intro::before, .portrait { grid-area: 1 / 1; }
-  .intro::before { width: min(480px, 100%); margin: 0; }
-  .portrait { width: min(238px, 49.6%); height: auto; aspect-ratio: 1; }
   .intro-text { grid-area: 2 / 1; text-align: center; }
   .intro h1 { font-size: 76px; }
   .quick { justify-content: center; }
@@ -236,7 +241,7 @@ address { font-style: normal; }
   .page-head { padding-block: 188px 48px; }
   .page-head::before { background: linear-gradient(var(--band), var(--band)) 0 150px / 100% 100% no-repeat, url(ajrak/medallion.svg) 50% 14px / 300px 300px no-repeat; }
   .page-head p { font-size: 19px; }
-  .intro { row-gap: 32px; padding-block: 24px 40px; }
+  .intro { --pw: 198px; --ph: 264px; --b: 31.5px; row-gap: 40px; padding-block: 34px 40px; }
   .intro::after { height: 210px; background-size: 32px 36px, auto, 72px 72px; }
   .portrait { border-width: 5px; }
   .intro h1 { font-size: 56px; }
@@ -258,7 +263,7 @@ address { font-style: normal; }
   .jump { justify-content: flex-start; gap: 8px 22px; margin-bottom: 48px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .intro::before, .walks { animation: none; }
+  .walks { animation: none; }
   .thumb { transition: none; }
   .thumb:hover { transform: none; }
 }
