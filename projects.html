@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Projects · Waqar Ali Soomro</title>
 <meta name="author" content="Waqar Ali Soomro">
-<meta name="description" content="Course projects, seminar papers and side projects of Waqar Ali Soomro.">
+<meta name="description" content="Projects of Waqar Ali Soomro: tumour growth, mitochondrial DNA, genetic drift, course projects and seminar papers.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231D3B6E'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23FFFFFF'%3EW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,11 +30,47 @@
   </header>
   <div class="wrap page-head">
     <h1>Projects</h1>
-    <p>Coursework from the MSc at BME, newest first, then side projects in biology. Papers are linked where they are available, and joint work names my co-author.</p>
+    <p>My own projects on random models in biology, then coursework from the MSc at BME, newest first. Reports are linked where they are available, and joint work names my co-author.</p>
   </div>
 </div>
 
 <main class="wrap">
+
+  <section id="biology">
+    <h2>Stochastic models in biology</h2>
+    <div class="entries">
+    <article class="entry" id="tumour-growth">
+      <div class="entry-text">
+        <h3>Tumour growth with memory</h3>
+        <p class="work-meta">Own project, December 2026 · Python</p>
+        <p>How does age-dependent cell division change the growth rate and the extinction probability of a tumour? In this branching process each cell remembers its age, and divides or dies after a Gamma-distributed time.</p>
+        <ul><li><strong>Growth:</strong> for a fixed mean lifetime, memory slows growth, by up to 31% when no cell dies.</li><li><strong>Extinction:</strong> its probability stays the same if the fate of a cell does not depend on its lifetime.</li><li><strong>Real cells:</strong> I tested the model on <a href="https://github.com/meyer-lab/tHMM">public films</a> of 4,537 breast cancer cells. Without drug it predicts a growth of 1.59% per hour, against 1.51% measured and 1.28% predicted without memory. It fails at the highest drug dose.</li></ul>
+        <p class="docs"><a href="reports/tumour-growth-with-memory.pdf">Report (PDF)</a></p>
+      </div>
+      <a class="thumb" href="reports/tumour-growth-with-memory.pdf"><img src="thumbs/tumour-growth-with-memory.jpg" alt="First page of the document" loading="lazy"></a>
+    </article>
+    <article class="entry" id="mitochondrial-dna">
+      <div class="entry-text">
+        <h3>Mitochondrial DNA mutations in ageing cells</h3>
+        <p class="work-meta">Own project, December 2026 · Python</p>
+        <p>Can chance alone explain how mutations build up in the mitochondrial DNA of a cell with age? I used a Moran model, in which the copies in a cell are replaced at random, and proved its main properties.</p>
+        <ul><li><strong>Data:</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11885543/">published single-cell data</a> from 19 donors, aged 1 month to 92 years, fitted by maximum likelihood.</li><li><strong>Result:</strong> one pair of values reproduces the main rise with age, but the donors differ more than chance allows.</li><li><strong>Limit:</strong> the data do not show that selection is at work, and they do not rule it out.</li></ul>
+        <p class="docs"><a href="reports/mitochondrial-dna-mutations.pdf">Report (PDF)</a></p>
+      </div>
+      <a class="thumb" href="reports/mitochondrial-dna-mutations.pdf"><img src="thumbs/mitochondrial-dna-mutations.jpg" alt="First page of the document" loading="lazy"></a>
+    </article>
+    <article class="entry" id="genetic-drift">
+      <div class="entry-text">
+        <h3>Random genetic drift</h3>
+        <p class="work-meta">Simulation project, December 2026 · Python</p>
+        <p>In a finite population, one of two gene variants disappears by chance alone. How long does it take, and how much do sleeping individuals, such as seeds in the soil, delay it? The questions come from Gábor Pete’s project sheet for Stochastic Models at BME.</p>
+        <ul><li><strong>Without sleep:</strong> about 2.77<i>N</i> generations on average for <i>N</i> individuals, when both variants start equally common. Simulation agrees with the exact Markov chain and with the classical formula 4<i>N</i> ln 2.</li><li><strong>With sleep:</strong> if a sleep lasts at least <i>t</i> generations with probability <i>t</i><sup>−β</sup>, the loss takes much longer when β &lt; 1. When β &gt; 1 the delay disappears in large populations.</li><li><strong>Status:</strong> simulation and a heuristic argument support this threshold. It is not proved.</li></ul>
+        <p class="docs"><a href="reports/random-genetic-drift.pdf">Report (PDF)</a></p>
+      </div>
+      <a class="thumb" href="reports/random-genetic-drift.pdf"><img src="thumbs/random-genetic-drift.jpg" alt="First page of the document" loading="lazy"></a>
+    </article>
+    </div>
+  </section>
 
   <section>
     <h2>Course projects and seminar papers</h2>
@@ -120,33 +156,6 @@
         <h3>Portfolio theory</h3>
         <p class="work-meta">Mathematical Modelling Seminar 1, 2024 · with R. Mbhiza</p>
         <p>A seminar paper on how to balance risk and return when choosing investments.</p>
-      </div>
-    </article>
-    </div>
-  </section>
-
-  <section id="biology">
-    <h2>Side projects in biology</h2>
-    <div class="entries">
-    <article class="entry" id="genetic-drift">
-      <div class="entry-text">
-        <h3>Random genetic drift in the Wright–Fisher model</h3>
-        <p class="work-meta">In progress, 2026 · Python</p>
-        <p>In a finite population, one of two gene variants eventually disappears by chance alone. I simulate how long this takes and compare it with the diffusion result, about 4<i>N</i> ln 2 generations for <i>N</i> individuals when both variants start equally common. I also look at how “sleeping” individuals, such as seeds in the soil, delay the loss.</p>
-      </div>
-    </article>
-    <article class="entry" id="mitochondrial-dna">
-      <div class="entry-text">
-        <h3>Mitochondrial DNA mutations in ageing cells</h3>
-        <p class="work-meta">Planned</p>
-        <p>Question: can chance alone explain how mutations build up in the mitochondrial DNA of a cell with age? The plan is to use a Moran model.</p>
-      </div>
-    </article>
-    <article class="entry" id="tumour-growth">
-      <div class="entry-text">
-        <h3>Tumour growth with memory</h3>
-        <p class="work-meta">Planned</p>
-        <p>Question: how does age-dependent cell division change the growth rate and the extinction probability of a tumour? The plan is to use a non-Markovian branching process.</p>
       </div>
     </article>
     </div>
