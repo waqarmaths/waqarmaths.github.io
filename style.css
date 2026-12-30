@@ -168,7 +168,7 @@ main:has(> #design) section { margin-bottom: 0; padding-block: 84px; }
 .design .prose { font-size: 21px; color: #E3E7F3; }
 .figures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 20px; }
 .figures figure { margin: 0; }
-.figures img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid var(--band-rule); }
+.figures img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border: 1px solid var(--band-rule); }
 .figures figcaption { margin-top: 12px; font-family: var(--sans); font-size: 15px; line-height: 1.45; color: var(--band-soft); }
 .figures strong { display: block; font-family: var(--serif); font-size: 21px; font-weight: 500; color: var(--band-white); }
 .figures small { display: block; margin-top: 6px; font-size: 13px; }
