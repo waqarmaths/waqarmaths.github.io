@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Projects · Waqar Ali Soomro</title>
 <meta name="author" content="Waqar Ali Soomro">
-<meta name="description" content="Projects of Waqar Ali Soomro: tumour growth, mitochondrial DNA, genetic drift, course projects and seminar papers.">
+<meta name="description" content="Projects of Waqar Ali Soomro: random walks with memory, tumour growth, mitochondrial DNA, genetic drift, course projects and seminar papers.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231D3B6E'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23FFFFFF'%3EW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,11 +30,27 @@
   </header>
   <div class="wrap page-head">
     <h1>Projects</h1>
-    <p>My own projects on random models in biology, then coursework from the MSc at BME, newest first. Reports are linked where they are available, and joint work names my co-author.</p>
+    <p>My own projects on random walks and on random models in biology, then coursework from the MSc at BME, newest first. Reports are linked where they are available, and joint work names my co-author.</p>
   </div>
 </div>
 
 <main class="wrap">
+
+  <section id="random-walks">
+    <h2>Random walks with memory</h2>
+    <div class="entries">
+    <article class="entry" id="fading-memory">
+      <div class="entry-text">
+        <h3>Elephant random walk with fading memory</h3>
+        <p class="work-meta">Simulation project · Python</p>
+        <p>The elephant random walk remembers all its old steps equally well, and if it repeats them often enough, its limit is not Gaussian. Here the old steps slowly fade: step <i>k</i> has a weight that grows like <i>k</i><sup>β</sup>. How fast must the walk forget before the Gaussian limit comes back?</p>
+        <ul><li><strong>Known:</strong> Laulin found the critical point <span style="white-space:nowrap"><i>p</i><sub>c</sub>(β) = (4β + 3) / (4(β + 1))</span>. A short calculation in the report shows where it comes from.</li><li><strong>Simulation:</strong> 100,000 walks of 16,384 steps for each of five values of β, with repetition probability <i>p</i> = 0.9. They agree with the exact equations for the size of the walk.</li><li><strong>Answer:</strong> for <i>p</i> = 0.9 the Gaussian limit comes back when β ≥ 3/2. Near this point the convergence is slow, and even a million steps are not quite enough to see it.</li></ul>
+        <p class="docs"><a href="reports/elephant-walk-fading-memory.pdf">Report (PDF)</a></p>
+      </div>
+      <a class="thumb" href="reports/elephant-walk-fading-memory.pdf"><img src="thumbs/elephant-walk-fading-memory.jpg" alt="First page of the document" loading="lazy"></a>
+    </article>
+    </div>
+  </section>
 
   <section id="biology">
     <h2>Stochastic models in biology</h2>
